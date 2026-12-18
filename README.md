@@ -5,6 +5,33 @@ Beautilyze keeps its mobile app and Python API in one repository:
 - `mobile/` — Expo and React Native app
 - `backend/` — Flask API, skin type model, recommendation data, and SQLite database
 
+  ## Screenshots of the app
+  
+  ### Welcome Screen
+  <img width="393" height="838" alt="image" src="https://github.com/user-attachments/assets/e1b2d13e-7858-4a20-b5b6-3ddb0cf67313" />
+  
+  ### Set up Skin profile 
+  <img width="393" height="838" alt="image" src="https://github.com/user-attachments/assets/060fd11d-120c-4e92-9a39-996e7c9f0058" />
+  
+ ### Analysis 
+<img width="383" height="828" alt="image" src="https://github.com/user-attachments/assets/f4ca89fd-94fe-4321-82d2-eae8affa3cc3" />
+
+### Skin Results and Product Recommendations 
+<img width="393" height="838" alt="image" src="https://github.com/user-attachments/assets/cace479f-5310-4e2a-a4eb-d9635ff994f4" />
+
+### Skin care routines
+<img width="383" height="828" alt="image" src="https://github.com/user-attachments/assets/33e43941-a04f-45f8-a257-eb58e54a47d0" />
+
+### Example of Routines 
+<img width="393" height="838" alt="image" src="https://github.com/user-attachments/assets/9e42d5d4-c5dd-4876-8260-57eba228a019" />
+
+
+
+
+
+
+  
+
 ## Run the backend
 
 From `backend/`, start the API with `python app.py`. It listens on port `5000` and exposes `/health`, `/predict`, and the account routes `/auth/register`, `/auth/login`, `/auth/me` (GET/PUT), and `/auth/logout`. Uploads larger than 20 MB are rejected. The backend uses local OpenCV face checks and the bundled PyTorch model; it does not require an external AI API key.
